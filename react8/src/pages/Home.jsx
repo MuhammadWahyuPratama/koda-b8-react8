@@ -20,6 +20,9 @@ function Home() {
         <h1 className="text-3xl font-bold text-white">
           Halo, {user.username} 👋
         </h1>
+        <p className="text-slate-300">
+          welkam bek egen, i hopp u hapi
+        </p>
 
         <button
           onClick={handleLogout}

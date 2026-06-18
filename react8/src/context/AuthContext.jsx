@@ -1,9 +1,10 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext } from "react";
+import useLocalStorage from "../hooks/useLocalStorage";
 
 const AuthContext = createContext();
 
 export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null);
+  const [user, setUser] = useLocalStorage("user", null);
 
   function login(username, password) {
     if (username === "pra" && password === "123") {
@@ -18,6 +19,7 @@ export function AuthProvider({ children }) {
 
   function logout() {
     setUser(null);
+    localStorage.removeItem("user");
   }
 
   return (

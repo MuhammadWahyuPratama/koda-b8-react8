@@ -3,15 +3,12 @@ import { useAuth } from "../context/AuthContext";
 import { CiLogin } from "react-icons/ci";
 import { useNavigate } from "react-router-dom";
 
-
 function LoginPage() {
   const { login } = useAuth();
 
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
-
-  
 
   function handleSubmit(e) {
     e.preventDefault();
@@ -36,9 +33,8 @@ function LoginPage() {
           />
 
           <h1 className="mt-8 text-5xl font-bold text-white">DEPOK FAMILY</h1>
-
-        </div>
           <p className="mt-4 max-w-md text-lg text-slate-300">Batch 8</p>
+        </div>
       </section>
 
       <section className="flex w-full items-center justify-center bg-gradient-to-br from-black via-orange-600 to-orange-500 px-6 md:w-1/2">
